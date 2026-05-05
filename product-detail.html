@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Product Details - Swapna Sajavat Premium Furniture">
+    <title>Product Details - Swapna Sajavat</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="product-detail.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="container">
+            <div class="nav-wrapper">
+                <a href="index.html" class="logo">
+                    <img src="Logo.svg" alt="Swapna Sajavat">
+                </a>
+                <div class="nav-toggle" id="navToggle">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+                <ul class="nav-menu" id="navMenu">
+                    <li><a href="index.html#home" class="nav-link">Home</a></li>
+                    <li><a href="index.html#about" class="nav-link">About</a></li>
+                    <li><a href="index.html#categories" class="nav-link">Categories</a></li>
+                    <li><a href="index.html#products" class="nav-link">Products</a></li>
+                    <li><a href="index.html#gallery" class="nav-link">Gallery</a></li>
+                    <li><a href="index.html#testimonials" class="nav-link">Testimonials</a></li>
+                    <li><a href="index.html#contact" class="nav-link">Contact</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Breadcrumb -->
+    <section class="breadcrumb-section">
+        <div class="container">
+            <div class="breadcrumb">
+                <a href="index.html"><i class="fas fa-home"></i> Home</a>
+                <span class="separator">/</span>
+                <a href="index.html#products">Products</a>
+                <span class="separator">/</span>
+                <span id="breadcrumbProduct">Product Details</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Product Detail Section -->
+    <section class="product-detail-section">
+        <div class="container">
+            <div class="product-detail-grid">
+                <!-- Product Images -->
+                <div class="product-images-column">
+                    <div class="product-main-image">
+                        <img src="Image 1.jpg" alt="Product" id="mainProductImage">
+                        <div class="product-badge">
+                            <i class="fas fa-star"></i> Premium Quality
+                        </div>
+                        <button class="image-zoom-btn" id="zoomBtn">
+                            <i class="fas fa-search-plus"></i>
+                        </button>
+                    </div>
+                    <div class="product-thumbnail-grid" id="thumbnailGrid">
+                        <div class="product-thumbnail active" data-image="Image 1.jpg">
+                            <img src="Image 1.jpg" alt="View 1">
+                        </div>
+                        <div class="product-thumbnail" data-image="Image 2.jpg">
+                            <img src="Image 2.jpg" alt="View 2">
+                        </div>
+                        <div class="product-thumbnail" data-image="Image 3.jpg">
+                            <img src="Image 3.jpg" alt="View 3">
+                        </div>
+                        <div class="product-thumbnail" data-image="Image 4.jpg">
+                            <img src="Image 4.jpg" alt="View 4">
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product Details -->
+                <div class="product-info-column">
+                    <div class="product-category-badge">
+                        <i class="fas fa-tag"></i> <span id="productCategory">Beds</span>
+                    </div>
+                    
+                    <h1 class="product-title" id="productTitle">Premium Wooden Bed</h1>
+                    
+                    <div class="product-rating">
+                        <div class="rating-stars">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                        <span class="rating-text">(5.0) 128 Reviews</span>
+                    </div>
+                    
+                    <div class="product-price-section">
+                        <div class="current-price" id="productPrice">₹45,000</div>
+                        <div class="original-price" id="originalPrice">₹60,000</div>
+                        <div class="discount-badge">25% OFF</div>
+                    </div>
+                    
+                    <div class="product-divider"></div>
+                    
+                    <div class="product-description">
+                        <h3>Product Description</h3>
+                        <p id="productDescription">Elegant wooden bed crafted from premium teak wood with intricate designs. Perfect for modern bedrooms. This premium furniture piece is crafted with attention to detail and designed to elevate your living space.</p>
+                    </div>
+                    
+                    <div class="product-info-cards">
+                        <div class="info-card">
+                            <div class="info-icon">
+                                <i class="fas fa-cube"></i>
+                            </div>
+                            <div class="info-text">
+                                <h4>Material</h4>
+                                <p id="productMaterial">Solid Teak Wood</p>
+                            </div>
+                        </div>
+                        <div class="info-card">
+                            <div class="info-icon">
+                                <i class="fas fa-ruler-combined"></i>
+                            </div>
+                            <div class="info-text">
+                                <h4>Dimensions</h4>
+                                <p>78" L x 72" W x 42" H</p>
+                            </div>
+                        </div>
+                        <div class="info-card">
+                            <div class="info-icon">
+                                <i class="fas fa-truck"></i>
+                            </div>
+                            <div class="info-text">
+                                <h4>Delivery</h4>
+                                <p>3-5 Business Days</p>
+                            </div>
+                        </div>
+                        <div class="info-card">
+                            <div class="info-icon">
+                                <i class="fas fa-shield-alt"></i>
+                            </div>
+                            <div class="info-text">
+                                <h4>Warranty</h4>
+                                <p>2 Years</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="product-actions">
+                        <a href="tel:+918511788003" class="action-btn btn-call">
+                            <i class="fas fa-phone-alt"></i>
+                            <span>Call for Inquiry</span>
+                        </a>
+                        <a href="https://wa.me/918511788003" class="action-btn btn-whatsapp">
+                            <i class="fab fa-whatsapp"></i>
+                            <span>WhatsApp</span>
+                        </a>
+                        <a href="index.html#contact" class="action-btn btn-message">
+                            <i class="fas fa-envelope"></i>
+                            <span>Send Message</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Product Features Section -->
+    <section class="product-features-section">
+        <div class="container">
+            <h2 class="section-title">Key Features</h2>
+            <div class="features-grid">
+                <div class="feature-item">
+                    <div class="feature-icon">
+                        <i class="fas fa-check-circle"></i>
+                    </div>
+                    <h4>Premium Quality Materials</h4>
+                    <p>Crafted from the finest solid teak wood for durability and elegance</p>
+                </div>
+                <div class="feature-item">
+                    <div class="feature-icon">
+                        <i class="fas fa-check-circle"></i>
+                    </div>
+                    <h4>Expert Craftsmanship</h4>
+                    <p>Handcrafted by skilled artisans with attention to every detail</p>
+                </div>
+                <div class="feature-item">
+                    <div class="feature-icon">
+                        <i class="fas fa-check-circle"></i>
+                    </div>
+                    <h4>Modern Design</h4>
+                    <p>Contemporary styling that complements any bedroom decor</p>
+                </div>
+                <div class="feature-item">
+                    <div class="feature-icon">
+                        <i class="fas fa-check-circle"></i>
+                    </div>
+                    <h4>Easy Maintenance</h4>
+                    <p>Simple to clean and maintain for long-lasting beauty</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Related Products Section -->
+    <section class="related-products-section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Related Products</h2>
+                <p class="section-subtitle">You might also like these premium furniture pieces</p>
+            </div>
+            <div class="related-products-grid" id="relatedProductsGrid"></div>
+        </div>
+    </section>
+
+    <!-- Back to Top Button -->
+    <button class="back-to-top" id="backToTop">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-col">
+                    <h4>About Us</h4>
+                    <p>Swapna Sajavat is Ahmedabad's largest furniture showroom, offering premium quality furniture for homes and offices.</p>
+                </div>
+                <div class="footer-col">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="index.html#home">Home</a></li>
+                        <li><a href="index.html#about">About</a></li>
+                        <li><a href="index.html#categories">Categories</a></li>
+                        <li><a href="index.html#products">Products</a></li>
+                        <li><a href="index.html#contact">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Contact Info</h4>
+                    <ul>
+                        <li><i class="fas fa-phone"></i> +91 85117 88003</li>
+                        <li><i class="fas fa-phone"></i> +91 91733 61575</li>
+                        <li><i class="fas fa-map-marker-alt"></i> Bopal, Ahmedabad</li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Business Hours</h4>
+                    <ul>
+                        <li>Mon - Sat: 10:00 AM - 8:00 PM</li>
+                        <li>Sunday: 11:00 AM - 6:00 PM</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Swapna Sajavat. All rights reserved. | Designed with <i class="fas fa-heart"></i> for Premium Furniture</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="product-detail.js"></script>
+</body>
+</html>
